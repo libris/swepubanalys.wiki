@@ -1,2 +1,2 @@
 Welcome to the swepubanalys wiki!
-[Projektfil för IntelliJ IDEA]
+[[Projektfil för IntelliJ IDEA]]
